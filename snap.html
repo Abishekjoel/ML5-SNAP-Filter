@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.11/lib/p5.js"></script>
+  <script src="https://unpkg.com/ml5@1/dist/ml5.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+  <title>AR Face Filters</title>
+</head>
+<body>
+
+<div class="main-wrapper">
+
+  <!-- LEFT PANEL -->
+  <div class="left-panel">
+
+    <h2 class="title">✨ AR Filters</h2>
+    <p class="subtitle">Choose a filter below</p>
+
+    <div class="filter-list">
+    <!-- Upload Custom Filter -->
+      <label class="card upload-card">
+        <input id="uploadInput" type="file" accept="image/*" onchange="uploadFilter(event)">
+        <img src="upload.png" />
+        <span>Upload your own images 🤗😜</span>
+      </label>
+
+      <div class="card" onclick="selectFilter('filters/cat.png')">
+        <img src="filters/cat.png" />
+        <span>Cat Mask</span>
+      </div>
+
+      <div class="card" onclick="selectFilter('filters/dog.png')">
+        <img src="filters/dog.png" />
+        <span>Dog Mask</span>
+      </div>
+
+      <div class="card" onclick="selectFilter('filters/joker.png')">
+        <img src="filters/joker.png" />
+        <span>Joker Mask</span>
+      </div>
+
+      <div class="card" onclick="selectFilter('filters/skleton.webp')">
+        <img src="filters/skleton.webp" />
+        <span>Skull Mask</span>
+      </div>
+
+  
+      <div class="card" onclick="selectFilter('filters/batman.png')">
+        <img src="filters/batman.png" />
+        <span>Batman Mask</span>
+      </div>
+
+      <!-- <div class="card" onclick="selectFilter('filters/ajayanna.jpg')">
+        <img src="filters/ajayanna.jpg" />
+        <span>AJAY ANNA Mask</span>
+      </div> -->
+      <div class="card" onclick="selectFilter('filters/panda.png')">
+        <img src="filters/panda.png" />
+        <span>Panda Mask</span>
+      </div>
+
+      <div class="card" onclick="selectFilter('filters/vijay.png')">
+        <img src="filters/vijay.png" />
+        <span>Vijay Mask</span>
+      </div><div class="card" onclick="selectFilter('filters/pink.webp')">
+        <img src="filters/pink.webp" />
+        <span>susmi Mask</span>
+      </div>
+
+
+    </div>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="right-panel">
+    <div class="float-circle">
+
+    </div>
+      <div id="canvas-holder"></div>
+         <div class="float-circle">
+      
+    </div>
+      <button class="capture-btn" onclick="capturePhoto()">📸 Capture</button>
+        <div class="float-circle1">
+
+    </div>
+  </div>
+
+</div>
+
+<script src="sketch.js"></script>
+</body>
+</html>
